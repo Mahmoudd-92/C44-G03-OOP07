@@ -33,7 +33,7 @@ namespace Assignment
             operationCount++;
             if (b == 0)
             {
-                Console.WriteLine("Error: Division by zero.");
+                Console.WriteLine("Error: Divided by zero.");
                 return 0;
             }
             else return a / b;
@@ -48,7 +48,10 @@ namespace Assignment
         public static double Average(double[] numbers)
         {
             operationCount++;
-            if (numbers.Length == 0) return 0;
+            if (numbers.Length == 0)
+            {
+                return 0;
+            }
             double sum = 0;
             foreach (var num in numbers)
             {
